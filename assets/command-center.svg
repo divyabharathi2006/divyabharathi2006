@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+<title id="title">Divyabharathi V | Developer Command Center</title><desc id="desc">Neon cyber terminal with animated radar. Network engineering, defensive cybersecurity and Python development.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080c19"/><stop offset="1" stop-color="#19102b"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#28f5d2"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+ <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#99b0da" stroke-opacity=".09"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#1de9c5" stop-opacity=".17"/><stop offset="1" stop-color="#1de9c5" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="998" height="318" rx="17" fill="url(#bg)" stroke="#44375e" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="316" rx="16" fill="url(#grid)"/>
+<path d="M18 2H982" stroke="url(#edge)" stroke-width="3"/>
+<rect x="18" y="18" width="964" height="38" rx="8" fill="#141b2d" stroke="#2d3852"/>
+<g font-family="monospace" font-size="13" fill="#9daec7"><circle cx="38" cy="37" r="5" fill="#f472b6"/><circle cx="54" cy="37" r="5" fill="#fbbf24"/><circle cx="70" cy="37" r="5" fill="#28f5d2"/><text x="88" y="42">divya@devstation:~ / profile</text><text x="958" y="42" text-anchor="end" fill="#28f5d2">● SYSTEM ONLINE</text></g>
+<g font-family="monospace"><text x="42" y="92" font-size="15" letter-spacing="2" fill="#28f5d2">01 / IDENTITY AUTHENTICATED</text>
+<text x="40" y="151" font-size="53" font-weight="bold" fill="#f3f5ff">DIVYABHARATHI V</text>
+<text x="43" y="185" font-size="17" fill="#c4b5fd">NETWORK ENGINEERING / DEFENSIVE SECURITY</text>
+<text x="43" y="210" font-size="17" fill="#c4b5fd">PYTHON DEVELOPMENT / B.E. IT '27</text>
+<rect x="42" y="231" width="332" height="32" rx="6" fill="#112c31" stroke="#235b58"/>
+<text x="54" y="252" font-size="13" fill="#64f6d9">STATUS: OPEN TO ENTRY-LEVEL ROLES</text>
+<text x="43" y="293" font-size="13" fill="#9daec7">$ sudo make the internet safer</text><rect x="304" y="281" width="8" height="15" fill="#f472b6"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.4s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(844 173)">
+<circle r="122" fill="url(#glow)"/>
+<g fill="none" stroke="#245c65"><circle r="101"/><circle r="74"/><circle r="48"/><circle r="22"/><path d="M-101 0H101M0-101V101M-71-71L71 71M-71 71L71-71" stroke-dasharray="4 6"/></g>
+<g><path d="M0 0L0 -101A101 101 0 0 1 50 -87Z" fill="#28f5d2" opacity=".20"/><path d="M0 0L50 -87" stroke="#28f5d2" stroke-width="2"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/></g>
+<g fill="#f472b6"><circle cx="-48" cy="-32" r="4"/><circle cx="56" cy="43" r="3.5"/><circle cx="23" cy="-65" r="3"/></g>
+<circle r="5" fill="#28f5d2"/>
+</g><text x="844" y="294" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="2" fill="#a78bfa">RADAR / SIMULATION</text>
+</svg>
