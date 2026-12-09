@@ -1,40 +1,37 @@
 
-<!-- =========================================================
-     DIVYABHARATHI V - CINEMATIC GITHUB PROFILE
-     NEON PINK | PURPLE | CYBER THEME
-     ========================================================= -->
+<!--
+===========================================================
+ DIVYABHARATHI V | CINEMATIC GITHUB PROFILE
+ THEME: NEON CYBERPUNK
+ COLORS: BLACK | PINK | PURPLE | CYAN
+===========================================================
+-->
+
+<!-- ================= HERO ================= -->
 
 <div align="center">
 
-<!-- HERO BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&color=0:090014,40:240A38,75:581C87,100:090014&text=DIVYABHARATHI%20V&fontSize=58&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=THE%20FUTURE%20IS%20BUILT%20BY%20BUILDERS&descSize=16&descAlignY=65" alt="Cinematic Banner"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&color=0:090014,40:240A38,75:581C87,100:090014&text=DIVYABHARATHI%20V&fontSize=58&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=THE%20FUTURE%20IS%20BUILT%20BY%20BUILDERS&descSize=16&descAlignY=65" alt="Hero Banner"/>
+<br>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=34&duration=3500&pause=1200&color=FF69B4&center=true&vCenter=true&width=1000&height=90&lines=DIVYABHARATHI%20V" alt="Animated Name"/>
 
-<!-- ANIMATED NAME -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&height=50&lines=FULL+STACK+DEVELOPER;CYBERSECURITY+ENTHUSIAST;NETWORK+ENGINEERING+EXPLORER;BUILDING+THE+FUTURE+WITH+CODE" alt="Animated Roles"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=34&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=1000&height=75&lines=DIVYABHARATHI+V;WELCOME+TO+MY+DIGITAL+WORLD" alt="Animated Name"/>
-
-<!-- ANIMATED PROFESSION -->
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=850&height=55&lines=FULL+STACK+DEVELOPER;CYBERSECURITY+ENTHUSIAST;NETWORK+ENGINEERING+EXPLORER;BUILDING+THE+FUTURE+WITH+CODE" alt="Animated Profession"/>
-
-<br/>
+<br><br>
 
 <img src="https://img.shields.io/badge/INNOVATE-FF69B4?style=for-the-badge&labelColor=090014" alt="Innovate"/>
 <img src="https://img.shields.io/badge/DEVELOP-A78BFA?style=for-the-badge&labelColor=090014" alt="Develop"/>
 <img src="https://img.shields.io/badge/SECURE-06B6D4?style=for-the-badge&labelColor=090014" alt="Secure"/>
 
-<br/><br/>
-
-<!-- PROFILE BADGES -->
+<br><br>
 
 <img src="https://img.shields.io/github/followers/divyabharathi2006?style=for-the-badge&logo=github&label=FOLLOWERS&color=FF69B4&labelColor=090014" alt="Followers"/>
 <img src="https://img.shields.io/github/stars/divyabharathi2006?style=for-the-badge&logo=github&label=STARS&color=A78BFA&labelColor=090014" alt="Stars"/>
 <img src="https://komarev.com/ghpvc/?username=divyabharathi2006&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS" alt="Profile Views"/>
 
-<br/><br/>
+<br><br>
 
 **CODE • INNOVATE • SECURE • CREATE**
 
@@ -42,7 +39,7 @@
 
 ---
 
-<!-- ABOUT ME -->
+<!-- ================= ABOUT ================= -->
 
 <h2 align="center">◈ ABOUT THE DEVELOPER ◈</h2>
 
@@ -61,14 +58,12 @@ A passionate developer interested in software engineering, cybersecurity, networ
 - ⚡ Working with Python, React and FastAPI
 - 🚀 Turning ideas into real-world applications
 - 🎯 Always learning and improving
-- 🤝 Open to collaboration
 
 **MY PHILOSOPHY**
 
 `Think Different. Build Better. Stay Curious.`
 
 </td>
-
 <td width="35%" align="center" valign="middle">
 
 <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="100%" alt="Coding Animation"/>
@@ -79,7 +74,7 @@ A passionate developer interested in software engineering, cybersecurity, networ
 
 ---
 
-<!-- TECHNOLOGY STACK -->
+<!-- ================= TECHNOLOGY ================= -->
 
 <h2 align="center">◈ TECHNOLOGY ARSENAL ◈</h2>
 
@@ -89,35 +84,27 @@ A passionate developer interested in software engineering, cybersecurity, networ
 
 <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css&theme=dark" alt="Programming Languages"/>
 
-<br/>
-
 ### FRONTEND DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap&theme=dark" alt="Frontend"/>
-
-<br/>
 
 ### BACKEND & DATABASE
 
 <img src="https://skillicons.dev/icons?i=fastapi,nodejs,flask,sqlite,mysql,postgres&theme=dark" alt="Backend"/>
 
-<br/>
-
 ### CYBERSECURITY & NETWORKING
 
-<img src="https://skillicons.dev/icons?i=kali,linux,bash,powershell&theme=dark" alt="Cybersecurity"/>
-
-<br/>
+<img src="https://skillicons.dev/icons?i=kali,linux,bash,powershell,wireshark&theme=dark" alt="Cybersecurity"/>
 
 ### DEVELOPMENT TOOLS
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" alt="Development Tools"/>
 
 </div>
 
 ---
 
-<!-- FEATURED PROJECTS -->
+<!-- ================= PROJECTS ================= -->
 
 <h2 align="center">◈ FEATURED PROJECTS ◈</h2>
 
@@ -135,7 +122,7 @@ A passionate developer interested in software engineering, cybersecurity, networ
 <p>Local-first security operations and website monitoring application.</p>
 
 <a href="https://github.com/divyabharathi2006/CyberSentinel-AI-SOC">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-EC4899?style=for-the-badge&logo=github" alt="View CyberSentinel"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-EC4899?style=for-the-badge&logo=github" alt="CyberSentinel"/>
 </a>
 
 </td>
@@ -144,12 +131,12 @@ A passionate developer interested in software engineering, cybersecurity, networ
 
 <h3>☁️ CLOUD STORAGE</h3>
 
-<img src="https://img.shields.io/badge/FULL--STACK-PLATFORM-A78BFA?style=flat-square" alt="Cloud Storage"/>
+<img src="https://img.shields.io/badge/FULL--STACK-PLATFORM-A78BFA?style=flat-square" alt="Full Stack"/>
 
 <p>Cloud-based file storage and management application.</p>
 
 <a href="https://github.com/divyabharathi2006/Cloud-Storage">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-A78BFA?style=for-the-badge&logo=github" alt="View Cloud Storage"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-A78BFA?style=for-the-badge&logo=github" alt="Cloud Storage"/>
 </a>
 
 </td>
@@ -158,12 +145,12 @@ A passionate developer interested in software engineering, cybersecurity, networ
 
 <h3>🎓 COLLEGE SYSTEM</h3>
 
-<img src="https://img.shields.io/badge/MANAGEMENT-SYSTEM-06B6D4?style=flat-square" alt="College System"/>
+<img src="https://img.shields.io/badge/MANAGEMENT-SYSTEM-06B6D4?style=flat-square" alt="Management"/>
 
 <p>College management system development project.</p>
 
 <a href="https://github.com/divyabharathi2006/College-Sysytem">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-06B6D4?style=for-the-badge&logo=github" alt="View College System"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-06B6D4?style=for-the-badge&logo=github" alt="College System"/>
 </a>
 
 </td>
@@ -175,7 +162,7 @@ A passionate developer interested in software engineering, cybersecurity, networ
 
 ---
 
-<!-- GITHUB STATISTICS -->
+<!-- ================= GITHUB STATISTICS ================= -->
 
 <h2 align="center">◈ DEVELOPER ANALYTICS ◈</h2>
 
@@ -185,27 +172,27 @@ A passionate developer interested in software engineering, cybersecurity, networ
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=divyabharathi2006&layout=compact&theme=tokyonight&hide_border=true&title_color=F472B6&bg_color=09090F" alt="Top Languages"/>
 
-<br/><br/>
+<br><br>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=divyabharathi2006&theme=tokyonight&hide_border=true&background=09090F&stroke=EC4899&ring=F472B6&fire=A78BFA&currStreakLabel=F472B6&sideLabels=06B6D4" alt="GitHub Streak"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=divyabharathi2006&theme=tokyonight&hide_border=true&background=09090F&stroke=EC4899&ring=F472B6&fire=A78BFA&currStreakLabel=F472B6&sideLabels=06B6D4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-<!-- CONTRIBUTION FREQUENCY -->
+<!-- ================= CONTRIBUTION FREQUENCY ================= -->
 
 <h2 align="center">◈ CONTRIBUTION FREQUENCY ◈</h2>
 
 <div align="center">
 
 <img
-src="https://github-readme-activity-graph.vercel.app/graph?username=divyabharathi2006&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"
-alt="GitHub Contribution Activity"
-width="100%"
+  width="100%"
+  src="https://ghchart.rshah.org/FF69B4/divyabharathi2006"
+  alt="Divyabharathi V GitHub Contribution Frequency"
 />
 
-<br/><br/>
+<br>
 
 **A YEAR OF CODE. A JOURNEY OF CONSISTENCY.**
 
@@ -213,7 +200,7 @@ width="100%"
 
 ---
 
-<!-- CONTRIBUTION MATRIX -->
+<!-- ================= CONTRIBUTION MATRIX ================= -->
 
 <h2 align="center">◈ CONTRIBUTION MATRIX ◈</h2>
 
@@ -229,13 +216,13 @@ width="100%"
     srcset="https://raw.githubusercontent.com/divyabharathi2006/divyabharathi2006/output/github-contribution-grid-snake.svg"
   />
   <img
-    src="https://raw.githubusercontent.com/divyabharathi2006/divyabharathi2006/output/github-contribution-grid-snake.svg"
-    alt="Animated GitHub Contribution Snake"
     width="100%"
+    src="https://ghchart.rshah.org/FF69B4/divyabharathi2006"
+    alt="GitHub Contribution Matrix"
   />
 </picture>
 
-<br/><br/>
+<br>
 
 **EVERY CONTRIBUTION COUNTS. EVERY LINE TELLS A STORY.**
 
@@ -243,7 +230,7 @@ width="100%"
 
 ---
 
-<!-- CONNECT -->
+<!-- ================= CONNECT ================= -->
 
 <h2 align="center">◈ ESTABLISH CONNECTION ◈</h2>
 
@@ -257,15 +244,15 @@ width="100%"
 <img src="https://img.shields.io/badge/EMAIL-CONTACT-A78BFA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<br/><br/>
+<br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=900&color=06B6D4&center=true&vCenter=true&width=650&height=45&lines=LET'S+BUILD+SOMETHING+EXTRAORDINARY;COLLABORATE.+CREATE.+INNOVATE." alt="Connect Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=900&color=06B6D4&center=true&vCenter=true&width=650&height=45&lines=LET'S+BUILD+SOMETHING+EXTRAORDINARY;COLLABORATE.+CREATE.+INNOVATE." alt="Connection Animation"/>
 
 </div>
 
 ---
 
-<!-- FOOTER -->
+<!-- ================= FOOTER ================= -->
 
 <div align="center">
 
@@ -273,10 +260,10 @@ width="100%"
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=800&height=55&lines=THE+FUTURE+IS+BUILT+BY+BUILDERS;KEEP+LEARNING.+KEEP+CREATING.;THANKS+FOR+VISITING+MY+PROFILE." alt="Footer Animation"/>
 
-<br/><br/>
+<br><br>
 
 **© DIVYABHARATHI V | ENGINEERED WITH PASSION.**
 
 </div>
 
-<!-- END OF README -->
+<!-- ================= END ================= -->
