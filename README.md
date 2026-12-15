@@ -4,18 +4,17 @@
      Dark & Light Mode Supported
 ====================================================== -->
 
-<!-- cinematic-vfx-2026:begin -->
-<p align="center"><img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Project-specific animated artwork" /></p>
+<!-- ANIMATED HEADER -->
 
-<div align="center">
-
-**A developer's notebook — network engineering, cybersecurity, Python and creative web experiences.**
-
-[Explore repositories](https://github.com/divyabharathi2006?tab=repositories) · [Featured projects](#explore-my-work) · [Connect](#connect)
-
-</div>
-
-<!-- cinematic-vfx-2026:end -->
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="assets/header-dark.svg">
+  <img
+    width="100%"
+    alt="Divyabharathi V | Network engineering, cybersecurity and Python"
+    src="assets/header-light.svg">
+</picture>
 
 <!-- PROFILE NAVIGATION -->
 
