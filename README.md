@@ -48,6 +48,21 @@
     src="assets/stack-light.svg">
 </picture>
 
+<h2>Developer profile</h2>
+
+I’m Divyabharathi V, an information technology student and developer interested in Python, cybersecurity and networking. I build applications and security projects to develop my technical skills.
+
+**Manager:** RDx (dine.rdx)
+
+**Communication:** Please keep messages professional and related to development, cybersecurity or collaboration. Flirting and personal advances are unwelcome.
+
+### Areas of focus
+
+- **Security operations** — exploring security events and investigations through CyberSentinel X and ThreatScope.
+- **Python development** — building applications with Flask and FastAPI.
+- **Networking** — learning TCP/IP, DNS and packet analysis with Wireshark.
+- **Web development** — creating interactive portfolio and application interfaces.
+
 <!-- GITHUB STATISTICS & LANGUAGES -->
 
 <picture>
