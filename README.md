@@ -5,9 +5,16 @@
 ====================================================== -->
 
 <!-- cinematic-vfx-2026:begin -->
-<p align="center">
-  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="DIVYABHARATHI V — CODE  /  NETWORKS  /  SECURITY  /  CREATIVE ENGINEERING" />
-</p>
+<p align="center"><img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Project-specific animated artwork" /></p>
+
+<div align="center">
+
+**A developer's notebook — network engineering, cybersecurity, Python and creative web experiences.**
+
+[Explore repositories](https://github.com/divyabharathi2006?tab=repositories) · [Featured projects](#explore-my-work) · [Connect](#connect)
+
+</div>
+
 <!-- cinematic-vfx-2026:end -->
 
 <!-- PROFILE NAVIGATION -->
