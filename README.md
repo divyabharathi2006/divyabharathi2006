@@ -4,17 +4,11 @@
      Dark & Light Mode Supported
 ====================================================== -->
 
-<!-- ANIMATED HEADER -->
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="assets/header-dark.svg">
-  <img
-    width="100%"
-    alt="Divyabharathi V | Network engineering, cybersecurity and Python"
-    src="assets/header-light.svg">
-</picture>
+<!-- cinematic-vfx-2026:begin -->
+<p align="center">
+  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="DIVYABHARATHI V — CODE  /  NETWORKS  /  SECURITY  /  CREATIVE ENGINEERING" />
+</p>
+<!-- cinematic-vfx-2026:end -->
 
 <!-- PROFILE NAVIGATION -->
 
