@@ -64,6 +64,15 @@
     src="assets/streak-light.svg">
 </picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img width="100%" src="assets/activity-light.svg" alt="Contributions and active days over the last four weeks"></picture>
+
+<details>
+<summary>Watch the contribution snake</summary>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/divyabharathi2006/divyabharathi2006/output/github-contribution-grid-snake-dark.svg"><img width="100%" src="https://raw.githubusercontent.com/divyabharathi2006/divyabharathi2006/output/github-contribution-grid-snake.svg" alt="Animated snake crossing my GitHub contribution calendar"></picture>
+
+</details>
+
 <!-- FEATURED PROJECTS -->
 
 <picture>
@@ -125,6 +134,10 @@
       src="assets/p3-light.svg">
   </picture>
 </a>
+
+<a href="https://github.com/divyabharathi2006/Traveler-Guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p4-dark.svg"><img width="49%" src="assets/p4-light.svg" alt="TravelerGuard AI"></picture></a> <a href="https://github.com/divyabharathi2006/College-Sysytem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p5-dark.svg"><img width="49%" src="assets/p5-light.svg" alt="College Attendance Prediction System"></picture></a>
+
+<a href="https://github.com/divyabharathi2006?tab=repositories&amp;sort=pushed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recent-dark.svg"><img width="100%" src="assets/recent-light.svg" alt="Browse recently updated public projects"></picture></a>
 
 <!-- CONNECT WITH ME -->
 
