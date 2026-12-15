@@ -54,7 +54,7 @@ jobs:
            im=Image.new('L',(1200,140))
            ImageDraw.Draw(im).text((0,0),s,255,font=ImageFont.truetype('DejaVuSansMono-Bold.ttf',110))
            return im.crop(im.getbbox()).resize((w,h))
-          projects=[('CyberSentinel X','CyberSentinel-AI-SOC','Collect and triage security events.','Python / FastAPI'),('ThreatScope','ThreatScope-Security-Operations-Lab','Investigate suspicious URLs in a SOC lab.','Browser / IOC analysis'),('Cloud Rdx','Cloud-Storage-System','Manage files and access on a private cloud.','Python / Flask'),('Cryptzero','Cryptzero','Inspect files for signs of encryption.','File security / Analysis')]
+          projects=[('CyberSentinel X','CyberSentinel-AI-SOC','Collect and triage security events.','Python / FastAPI'),('ThreatScope','ThreatScope-Security-Operations-Lab','Investigate suspicious URLs in a SOC lab.','Browser / IOC analysis'),('Cloud Rdx','Cloud-Storage-System','Manage files and access on a private cloud.','Python / Flask'),('Cryptzero','Cryptzero','Inspect files for signs of encryption.','File security / Analysis'),('TravelerGuard AI','Traveler-Guard','Travel safety and emergency assistance.','FastAPI / Mobile-first'),('College Attendance','College-Sysytem','Track attendance and predict shortfalls.','Flask / Academic records')]
           for theme in ['dark','light']:
            random.seed(8)
            dark=theme=='dark'
@@ -144,6 +144,30 @@ jobs:
            links=[('GitHub',url),('LinkedIn','https://www.linkedin.com/in/divyabharathi1604/'),('Email','mailto:d30008740@gmail.com')]
            for i,(n,_) in enumerate(links):
             start(62,320);group(i*.25);txt(25,39,'↗',22,red);txt(60,39,n,21);close();save('l'+str(i))
+           start(234)
+           title('activity','last 28 days  /  oldest to newest')
+           window=days[-28:]
+           txt(26,91,str(sum(window))+' contributions',22)
+           txt(26,126,str(sum(v>0 for v in window))+' active days',18,mut)
+           txt(26,164,'Peak day  '+str(max(window)),17,red)
+           for i,v in enumerate(window):
+            x=310+i*24
+            box(x,177,17,3,off)
+            if v:
+             h=max(5,round(v*112/max(window)))
+             group(i*.045,'flip');box(x,176-h,17,h,red if v==max(window) else pal[2],3);close()
+            if i%7==0:txt(x,209,'Week '+str(i//7+1),15,mut)
+           save('activity')
+           start(210)
+           title('recent','latest pushes  /  public projects  /  UTC')
+           recent=sorted([r for r in (repos if live else []) if not r['fork'] and r['name']!=user and r['pushed_at']],key=lambda r:r['pushed_at'],reverse=True)[:3]
+           for i,r in enumerate(recent):
+            y=85+46*i
+            box(26,y-12,10,10,red)
+            txt(52,y,r['name'][:44],19)
+            txt(628,y,(r['language'] or '—')[:16],17,mut)
+            txt(841,y,r['pushed_at'][:10],18,mut)
+           save('recent')
            start(124);txt(24,36,'$ git push origin main',20)
            for i in range(68):
             group(i*.035);box(25+i*14,56,12,12,red);close()
