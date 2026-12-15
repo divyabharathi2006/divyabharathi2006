@@ -16,6 +16,14 @@
     src="assets/header-light.svg">
 </picture>
 
+<!-- PROFILE NAVIGATION -->
+
+<p align="center">
+  <a href="#explore-my-work">Explore projects</a> &nbsp;✦&nbsp;
+  <a href="#more-projects">More projects</a> &nbsp;✦&nbsp;
+  <a href="#connect">Connect</a>
+</p>
+
 <!-- ABOUT ME | GIT LOG ANIMATION -->
 
 <picture>
@@ -138,6 +146,27 @@
 <a href="https://github.com/divyabharathi2006/Traveler-Guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p4-dark.svg"><img width="49%" src="assets/p4-light.svg" alt="TravelerGuard AI"></picture></a> <a href="https://github.com/divyabharathi2006/College-Sysytem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p5-dark.svg"><img width="49%" src="assets/p5-light.svg" alt="College Attendance Prediction System"></picture></a>
 
 <a href="https://github.com/divyabharathi2006?tab=repositories&amp;sort=pushed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recent-dark.svg"><img width="100%" src="assets/recent-light.svg" alt="Browse recently updated public projects"></picture></a>
+
+<h2 id="explore-my-work">🔴 Explore my work</h2>
+
+| Area | Project | What it explores |
+| --- | --- | --- |
+| Security operations | [CyberSentinel X](https://github.com/divyabharathi2006/CyberSentinel-AI-SOC) | Security event collection and detection |
+| Investigations | [ThreatScope](https://github.com/divyabharathi2006/ThreatScope-Security-Operations-Lab) | Suspicious URL and indicator analysis |
+| Cloud storage | [Cloud Rdx](https://github.com/divyabharathi2006/Cloud-Storage-System) | Self-hosted file management |
+| Application development | [College Attendance](https://github.com/divyabharathi2006/College-Sysytem) | Attendance management and prediction |
+
+<details id="more-projects">
+<summary>🔎 More projects to explore</summary>
+
+- [HashHunter](https://github.com/divyabharathi2006/HashHunter) — Local hash analysis and authorized auditing.
+- [TravelerGuard AI](https://github.com/divyabharathi2006/Traveler-Guard) — Travel safety and emergency assistance.
+- [Cryptzero](https://github.com/divyabharathi2006/Cryptzero) — File analysis and encryption detection.
+- [Interactive portfolio](https://github.com/divyabharathi2006/Portfolio_Divyabharathi-V) — Portfolio with animated visual effects.
+
+</details>
+
+<h2 id="connect">🔴 Connect</h2>
 
 <!-- CONNECT WITH ME -->
 
