@@ -78,7 +78,7 @@ jobs:
             box(25,24,11,11,red);txt(49,37,n,23);txt(220,36,s,16,mut)
            start(256)
            face=avatar or bitmap('DV',32,23)
-           name=bitmap('DIVYABHARATHI',94,12)
+           name=bitmap('DIVYABHARATHI V',109,12)
            for i in range(40):
             group(random.random()*1.4)
             for j in range(40):
@@ -86,17 +86,18 @@ jobs:
              box(28+i*5,28+j*5,4,4,pal[round(v*4/255)])
             close()
            add('<g class="noise">')
-           for i in range(94):
-            for j in range(12):box(272+i*7,67+j*7,6,6,random.choice(pal[:4]))
+           for i in range(109):
+            for j in range(12):box(272+i*6,67+j*7,5,6,random.choice(pal[:4]))
            close()
-           for i in range(94):
+           for i in range(109):
             group(.65+i*.015)
             for j in range(12):
-             if name.getpixel((i,j))>95:box(272+i*7,67+j*7,6,6,random.choice([red,red,pal[3],pal[2]]))
+             if name.getpixel((i,j))>95:box(272+i*6,67+j*7,5,6,random.choice([red,red,pal[3],pal[2]]))
             close()
-           add(f'<style>.portrait{{animation:reveal 9s infinite}}@keyframes reveal{{0%,16%,94%,100%{{opacity:0}}27%,84%{{opacity:1}}}}@media(prefers-reduced-motion:reduce){{.portrait{{animation:none}}}}</style><clipPath id="photo"><rect x="25" y="25" width="206" height="206" rx="12"/></clipPath><image class="portrait" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="data:image/jpeg;base64,{portrait}" x="25" y="25" width="206" height="206" clip-path="url(#photo)"/>')
+           add(f'<style>.portrait{{animation:reveal 9s infinite}}@keyframes reveal{{0%,100%{{opacity:1}}10%,16%{{opacity:0.32}}27%{{opacity:1}}}}@media(prefers-reduced-motion:reduce){{.portrait{{animation:none}}}}</style><clipPath id="photo"><rect x="25" y="25" width="206" height="206" rx="12"/></clipPath><image class="portrait" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="data:image/jpeg;base64,{portrait}" x="25" y="25" width="206" height="206" clip-path="url(#photo)"/>')
            txt(273,44,'@divyabharathi2006   /   INDIA',16,mut)
-           group(1.7);txt(273,190,'Network engineering  ·  Cybersecurity  ·  Python',22);close()
+           txt(273,190,'Network engineering  ·  Cybersecurity  ·  Python',22)
+           txt(273,225,'B.E. Information Technology  /  Class of 2027',16,mut)
            save('header')
            start(290);title('about','git log --oneline')
            for i,s in enumerate(['I’m Divyabharathi V, an IT student graduating in 2027.','I follow packets in Wireshark to see how DNS and TCP work.','I build Python tools for investigating security alerts.','My current project is CyberSentinel X, a security operations platform.','I’m working toward a career in network security.']):
